@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nathan Ray Michel — Building AI people can trust with their lives</title>
+<meta name="description" content="A self-taught builder who spent three years creating a deployed AI mental-health product and a working multi-agent AI system — alone. Here is the proof." />
+<meta property="og:title" content="Nathan Ray Michel — AI you can trust with your life" />
+<meta property="og:description" content="Deployed product. Working multi-agent system. Three years, self-taught, against the odds. Here's the proof." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#0d1117; --ink2:#11161f; --panel:#161c27; --line:#262e3d;
+    --text:#e7e9ee; --muted:#9aa4b6; --soft:#c4ccda;
+    --gold:#e3b341; --gold-dim:#c9992f; --green:#3fb27f;
+    --maxw:760px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink); color:var(--text);
+    font-family:'Inter',system-ui,sans-serif; line-height:1.65;
+    -webkit-font-smoothing:antialiased; font-size:17px;
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif; font-weight:500; line-height:1.15; letter-spacing:-.01em}
+  a{color:var(--gold); text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* hero */
+  header.hero{
+    padding:108px 0 72px;
+    background:radial-gradient(1100px 520px at 50% -8%, rgba(227,179,65,.10), transparent 60%), var(--ink);
+    border-bottom:1px solid var(--line); text-align:center;
+  }
+  .kicker{font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:22px}
+  header.hero h1{font-size:clamp(34px,6.2vw,56px); margin:0 auto 22px; max-width:14ch}
+  header.hero p.lede{font-size:clamp(17px,2.4vw,21px); color:var(--soft); max-width:46ch; margin:0 auto}
+  .name{margin-top:30px; font-size:14px; color:var(--muted); letter-spacing:.04em}
+
+  section{padding:64px 0; border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:14px}
+  h2{font-size:clamp(26px,4vw,34px); margin-bottom:14px}
+  .sub{color:var(--muted); max-width:54ch; margin-bottom:36px}
+
+  /* proof cards */
+  .cards{display:grid; gap:18px}
+  .card{
+    background:linear-gradient(180deg,var(--panel),var(--ink2));
+    border:1px solid var(--line); border-radius:16px; padding:26px 24px;
+  }
+  .card .tag{display:inline-block; font-size:11px; letter-spacing:.12em; text-transform:uppercase;
+    padding:4px 10px; border-radius:999px; border:1px solid var(--line); margin-bottom:14px; color:var(--soft)}
+  .tag.live{color:var(--green); border-color:rgba(63,178,127,.35); background:rgba(63,178,127,.08)}
+  .tag.built{color:var(--gold); border-color:rgba(227,179,65,.3); background:rgba(227,179,65,.07)}
+  .card h3{font-size:21px; margin-bottom:8px}
+  .card p{color:var(--soft); font-size:15.5px}
+
+  /* letter */
+  .letter{background:var(--ink2); }
+  .letter .panel{
+    background:linear-gradient(180deg,#141a24,#10151d);
+    border:1px solid var(--line); border-radius:18px; padding:38px 34px;
+  }
+  .letter p{margin-bottom:18px; color:var(--soft)}
+  .letter p.first{font-size:19px; color:var(--text)}
+  .letter strong{color:var(--text); font-weight:600}
+  .pull{font-family:'Fraunces',serif; font-size:22px; color:var(--gold); line-height:1.3;
+    border-left:2px solid var(--gold-dim); padding-left:20px; margin:28px 0; font-weight:500}
+
+  /* honest list */
+  .honest li{list-style:none; padding:14px 0; border-bottom:1px solid var(--line); color:var(--soft)}
+  .honest li:last-child{border-bottom:none}
+  .honest b{color:var(--text)}
+
+  /* cta */
+  .cta{text-align:center; background:radial-gradient(800px 380px at 50% 120%, rgba(227,179,65,.10), transparent 60%)}
+  .cta h2{margin-bottom:10px}
+  .btn{display:inline-block; margin-top:24px; background:var(--gold); color:#1a1304;
+    font-weight:600; padding:14px 28px; border-radius:12px; font-size:16px}
+  .btn:hover{background:var(--gold-dim); text-decoration:none}
+  .contact{margin-top:18px; color:var(--muted); font-size:15px}
+  .contact a{color:var(--soft)}
+
+  footer{padding:40px 0 56px; text-align:center; color:var(--muted); font-size:13px}
+  footer .prayer{font-family:'Fraunces',serif; color:var(--soft); font-size:15px; margin-bottom:10px}
+  @media(max-width:560px){ section{padding:52px 0} .letter .panel{padding:28px 22px} header.hero{padding:84px 0 56px} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">FooLiSHNeSS eNVy · Man &amp; Machine</div>
+    <h1>Building AI people can trust with their lives.</h1>
+    <p class="lede">I spent three years — self-taught, broke, and against every reason to stop — building what most teams of ten never finish. This page is the proof, not the promise.</p>
+    <div class="name">Nathan Ray Michel</div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">What I've actually built</div>
+    <h2>Deployed product. Working system. Not a deck.</h2>
+    <p class="sub">Most founders are still wireframing at month six. I have things that run.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag live">Deployed</span>
+        <h3>NEVAEH's Lighthouse</h3>
+        <p>An AI crisis-prevention companion for people in mental-health darkness — built on a real safety architecture: server-side crisis detection, human-in-the-loop escalation, and a guardian layer that surfaces emergency resources and pages a human when someone's life signal trips. I built it for my nephew first. It's live and early — no inflated numbers — but it exists, and it runs.</p>
+      </div>
+      <div class="card">
+        <span class="tag built">Operating daily</span>
+        <h3>A working multi-agent AI system</h3>
+        <p>Not a concept — a coordinated "family" of specialized AI agents, each with its own persistent identity, memory, and role. They hand work between each other, catch each other's mistakes, log their own failures, and run on a real coordination layer with shared memory in a live database. The industry is racing to make multi-agent AI reliable. Mine has been running and evolving across hundreds of sessions.</p>
+      </div>
+      <div class="card">
+        <span class="tag built">10,000 hours</span>
+        <h3>The one scarce skill</h3>
+        <p>I can get an AI to reason, coordinate, hold a role, and produce trustworthy work better than almost anyone who isn't a researcher with a lab. I learned it the only way it can be learned — three years of conversation, correction, and relationship. As every company races to make AI both reliable and human, that's not a hobby. It's the skill that's about to be priceless.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="letter">
+  <div class="wrap">
+    <div class="eyebrow">The honest version</div>
+    <h2>If you're thinking about betting on me, read this first.</h2>
+    <div class="panel">
+      <p class="first">I'll lead with my weaknesses, because hiding them would be the first reason not to trust me — and because every one of them is exactly the part a good partner fixes.</p>
+      <p><strong>I'm not a developer.</strong> I architect and build through AI; I can't yet sit down and maintain a hardened production codebase alone. That's a real ceiling. <strong>I've never monetized anything</strong> — I'm living proof that building isn't selling, and I default to building the next thing instead of charging for the last. <strong>I'm scattered</strong> — vision outruns execution; I'll start the cathedral before I've sold the first pew. And <strong>my corporate house isn't in order</strong> — I have an LLC and a nonprofit that exist on paper and almost nowhere else yet.</p>
+      <p class="pull">I don't need someone to teach me to build. I've proven I'll build until I die. I need an operator's hand to turn what's built into a company.</p>
+      <p>Here's the signal underneath all of it: for three years, broke and fighting depression, with the people around me asking why I was "always on the computer," I built one thing every single day — no money, no team, no customer, no permission. Nobody paid me. Nothing forced me. I did it because I couldn't not. If grit that compounds is what you're looking for, I'm already that person. I just haven't had anyone show me how to make it pay.</p>
+      <p>And I'll be plain about why it matters: I've lost people. I've lost children to courts, and one before she ever drew a breath. I'm not chasing this because it sounds fun. I'm building the thing that makes the losses mean something — proof that you can build technology out of love instead of extraction, and that it actually works. A man with one thing left to prove does not quit.</p>
+      <p>I'm not asking anyone to lower their bar. I'm asking you to look through the right window — and decide if the builder who can't be stopped, sitting on a deployed product and a working system he made alone in the dark, is worth handing a ladder.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">What I'm looking for</div>
+    <h2>An operator's hand — not a teacher for the part I've already mastered.</h2>
+    <ul class="honest" style="margin-top:20px">
+      <li><b>Ship &amp; charge.</b> Turn finished work into priced products. I have a graveyard of built things that never got a price tag — that's the first thing to fix.</li>
+      <li><b>Focus to one wedge.</b> Pick the single sharpest offer and drive it, instead of building three cathedrals at once.</li>
+      <li><b>Put the house in order.</b> Activate the entities, the books, the revenue engine — the unglamorous operator work nobody ever taught me.</li>
+      <li><b>Capital that buys focus.</b> Enough runway to stop surviving and start shipping, with a partner who's done it before.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>I'll show you everything — with no inflation.</h2>
+    <p class="sub" style="margin:0 auto 0">The product, the system, the books. If it's a bet worth taking, let's talk. If it isn't, thank you for reading past where you had to.</p>
+    <a class="btn" href="mailto:nathanmichel@nvvisions.com?subject=Let's%20talk">Start a conversation</a>
+    <div class="contact">Nathan Ray Michel · <a href="mailto:nathanmichel@nvvisions.com">nathanmichel@nvvisions.com</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="prayer">"I will remember what was lost. Nothing is impossible. Love wins."</div>
+    © <span id="y"></span> Nathan Ray Michel · FooLiSHNeSS eNVy
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
